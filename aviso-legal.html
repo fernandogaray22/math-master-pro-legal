@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aviso Legal - Math Master Pro</title>
+
+<style>
+    :root { --bg:#fff; --text:#222; --card:#f5f5f5; }
+    [data-theme="dark"] { --bg:#121212; --text:#e5e5e5; --card:#1e1e1e; }
+    body { margin:0; font-family:Arial; background:var(--bg); color:var(--text); }
+    header { background:var(--card); padding:15px 20px; display:flex; justify-content:space-between; }
+    nav a { margin-right:15px; color:var(--text); text-decoration:none; font-weight:bold; }
+    nav a:hover { color:#0077cc; }
+    .container { max-width:900px; margin:40px auto; padding:20px; background:var(--card); border-radius:10px; }
+    .theme-toggle { cursor:pointer; padding:8px 14px; background:#0077cc; color:white; border-radius:6px; border:none; }
+</style>
+
+<script>
+function toggleTheme(){
+    const t=document.documentElement.getAttribute("data-theme");
+    const n=t==="dark"?"light":"dark";
+    document.documentElement.setAttribute("data-theme",n);
+    localStorage.setItem("theme",n);
+}
+window.onload=()=>{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")||"light");};
+</script>
+
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="privacidad.html">Política de Privacidad</a>
+        <a href="terminos.html">Términos y Condiciones</a>
+        <a href="aviso-legal.html">Aviso Legal</a>
+    </nav>
+    <button class="theme-toggle" onclick="toggleTheme()">🌗 Tema</button>
+</header>
+
+<div class="container">
+<h1>Aviso Legal</h1>
+
+<p><strong>Desarrollador:</strong> Fernando Garay</p>
+<p><strong>Email:</strong> guzman2270@gmail.com</p>
+
+<h2>1. Objeto</h2>
+<p>Este documento regula el uso de la aplicación Math Master Pro.</p>
+
+<h2>2. Responsabilidad del usuario</h2>
+<p>El usuario se compromete a usar la app de forma legal.</p>
+
+<h2>3. Limitación de responsabilidad</h2>
+<p>El desarrollador no se hace responsable de errores derivados del mal uso.</p>
+
+<h2>4. Publicidad</h2>
+<p>La app utiliza Google AdMob. Los anuncios se limitan a intervalos de 10 minutos.</p>
+
+<h2>5. Legislación</h2>
+<p>Este documento se rige por la legislación española y europea.</p>
+
+</div>
+</body>
+</html>
